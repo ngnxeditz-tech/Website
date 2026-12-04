@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="Discover and play browser games made by NGNX.">
+  <title>NGNX GAMES — Play Beyond Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="loader" id="loader"><div class="loader-mark">N<span>G</span>NX</div><div class="loader-line"><i></i></div><small>INITIALIZING GAME LIBRARY</small></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="NGNX Games home"><span class="brand-symbol">N</span><span>NGNX <b>GAMES</b></span></a>
+    <nav class="main-nav" id="main-nav"><a class="active" href="#home">HOME</a><a href="#games">EXPLORE</a><a href="#about">ABOUT</a></nav>
+    <div class="top-actions"><button class="icon-btn" id="searchJump" aria-label="Search games">⌕</button><a class="admin-link" href="admin.html">ADMIN <span>↗</span></a><button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-backdrop"></div><div class="hero-grid"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> THE NGNX GAMING UNIVERSE</div>
+        <h1>PLAY<br><em>BEYOND</em><br>LIMITS<span class="red-dot">.</span></h1>
+        <p class="hero-copy">Discover new worlds. Take on new challenges.<br>Play experiences built by NGNX.</p>
+        <div class="hero-buttons"><a class="btn btn-primary" href="#games">EXPLORE GAMES <span>↗</span></a><a class="btn btn-ghost" href="#about">DISCOVER NGNX</a></div>
+        <div class="hero-meta"><span><b id="heroCount">—</b> GAMES IN LIBRARY</span><i></i><span>BUILT FOR THE BROWSER</span></div>
+      </div>
+      <div class="hero-side"><span>NGNX / GAME PORTAL</span><span class="side-line"></span><span>EST. 2026</span></div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-mark">↓</span><span>01 — 03</span></div>
+    </section>
+
+    <section class="ticker" aria-label="NGNX slogan"><div class="ticker-track"><span>DISCOVER</span><b>✳</b><span>EXPLORE</span><b>✳</b><span>PLAY</span><b>✳</b><span>REPEAT</span><b>✳</b><span>DISCOVER</span><b>✳</b><span>EXPLORE</span><b>✳</b><span>PLAY</span><b>✳</b><span>REPEAT</span><b>✳</b></div></section>
+
+    <section class="section games-section" id="games">
+      <div class="section-head"><div><div class="eyebrow"><span class="red-square"></span> YOUR NEXT ADVENTURE</div><h2>THE GAME <em>LIBRARY</em></h2><p class="section-sub">A growing collection of worlds waiting to be explored.</p></div><div class="library-count"><strong id="libraryCount">00</strong><span>AVAILABLE<br>EXPERIENCES</span></div></div>
+      <div class="filters"><label class="search-box"><span>⌕</span><input id="gameSearch" type="search" placeholder="Search games..." autocomplete="off"></label><div class="filter-buttons" id="genreFilters"><button class="filter active" data-genre="All">ALL GAMES</button></div><select id="sortGames" aria-label="Sort games"><option value="newest">NEWEST FIRST</option><option value="oldest">OLDEST FIRST</option><option value="az">A — Z</option></select></div>
+      <div class="game-grid" id="gameGrid"><div class="empty-state"><div class="empty-icon">✳</div><h3>THE LIBRARY IS LOADING</h3><p>Preparing the NGNX collection...</p></div></div>
+      <div class="library-foot"><span>NGNX GAMES / COLLECTION</span><span id="resultCount">0 RESULTS</span></div>
+    </section>
+
+    <section class="feature-band"><div class="feature-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="feature-monogram">N<span>G</span></div></div><div class="feature-copy"><div class="eyebrow"><span class="red-square"></span> MADE TO BE PLAYED</div><h2>ONE PORTAL.<br><em>ENDLESS WORLDS.</em></h2><p>NGNX GAMES brings our browser-playable projects together in one place. No installer, no waiting around. Find a game and jump straight in.</p><a href="#games" class="text-link">FIND YOUR NEXT GAME <span>→</span></a></div></section>
+
+    <section class="about-section" id="about"><div class="eyebrow"><span class="red-square"></span> THE IDEA</div><h2>CREATED BY NGNX.<br><em>PLAYED BY YOU.</em></h2><p>NGNX GAMES is a home for original browser gaming experiences. The collection will grow as new games are released.</p><div class="about-stats"><div><strong>01</strong><span>ONE DESTINATION</span></div><div><strong>∞</strong><span>ROOM TO GROW</span></div><div><strong>WEB</strong><span>PLAY IN YOUR BROWSER</span></div></div></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#"><span class="brand-symbol">N</span><span>NGNX <b>GAMES</b></span></a><span>© <span id="year"></span> NGNX GAMES. ALL RIGHTS RESERVED.</span><a href="admin.html">ADMIN ACCESS ↗</a></footer>
+
+  <div class="modal" id="gameModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><div class="modal-panel"><button class="modal-close" data-close aria-label="Close">×</button><div class="modal-cover" id="modalCover"></div><div class="modal-info"><div class="eyebrow" id="modalGenre">NGNX GAME</div><h2 id="modalTitle">GAME TITLE</h2><p id="modalDescription"></p><div class="modal-tags" id="modalTags"></div><a class="btn btn-primary" id="modalPlay" href="#" target="_blank" rel="noopener">PLAY NOW <span>↗</span></a></div></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script><script src="app.js"></script>
+</body>
+</html>
